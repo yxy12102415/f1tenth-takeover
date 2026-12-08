@@ -1,0 +1,37 @@
+--- mppi_control.hpp
++++ mppi_control.hpp
+@@ -22,0 +23,2 @@
++    std::array<double,horizon+1> preferred_forward_speed{};
++    double shortfall_weight=0.,progress_weight=0.;
+@@ -36 +38 @@
+-  void reset() {command_=acceleration_=delta_=servo_=0.;warm_=false;prediction_.clear();diag=Json::Value();}
++  void reset() {command_=acceleration_=delta_=0.;warm_=false;prediction_.clear();diag=Json::Value();}
+@@ -68 +70 @@
+-      Pose pose,double speed,double lateral,double yaw_rate,const World &world) {
++      Pose pose,double speed,double lateral,double yaw_rate,double servo_estimate,const World &world) {
+@@ -72 +74 @@
+-        !std::isfinite(speed+lateral+yaw_rate+pose.x+pose.y+pose.yaw) || speed<-.01 || speed>cap_+.4)
++        !std::isfinite(speed+lateral+yaw_rate+servo_estimate+pose.x+pose.y+pose.yaw) || speed<-.01 || speed>cap_+.4)
+@@ -77 +79 @@
+-    State initial{pose,std::max(0.,speed),lateral,yaw_rate,command_,servo_,acceleration_,delta_};
++    State initial{pose,std::max(0.,speed),lateral,yaw_rate,command_,servo_estimate,acceleration_,delta_};
+@@ -112,0 +115,13 @@
++        // Damp yaw motion relative to the path through straightening and S-bends.
++        const double reference_rate=wrap(r.pose.yaw-ref[j].pose.yaw)/.05;
++        cost+=.05*8.*std::pow(s.r-reference_rate,2);
++        const double preferred=world.preferred_forward_speed[j+1];
++        if(preferred>0.) {
++          const double advance=(s.pose.x-old.pose.x)*std::cos(r.pose.yaw)+
++                               (s.pose.y-old.pose.y)*std::sin(r.pose.yaw);
++          const double forward_speed=advance/.05;
++          const double shortfall=std::max(0.,preferred-forward_speed);
++          // Reward forward progress only up to the local speed target.
++          cost+=.05*world.shortfall_weight*shortfall*shortfall-
++                world.progress_weight*clip(advance,0.,preferred*.05);
++        }
+@@ -159 +174 @@
+-    sequence_=nominal;warm_=true;command_=next.command;servo_=next.servo;
++    sequence_=nominal;warm_=true;command_=next.command;
+@@ -175 +190 @@
+-  double cap_,command_=0.,acceleration_=0.,delta_=0.,servo_=0.;
++  double cap_,command_=0.,acceleration_=0.,delta_=0.;

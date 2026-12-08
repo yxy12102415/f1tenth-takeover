@@ -1,0 +1,13 @@
+--- joint_control.hpp
++++ joint_control.hpp
+@@ -88,8 +88,8 @@
+       size_t lo=i?i-1:i, hi=std::min(i+1,p.size()-1);
+       curvature.push_back((yaw[hi]-yaw[lo])/(arc[hi]-arc[lo]));
+     }
+-    if(std::abs(cross)>.25) throw std::runtime_error("tracking_cross_track_error");
+-    if(std::abs(heading)>.7) throw std::runtime_error("tracking_heading_error");
++    if(std::abs(cross)>.40) throw std::runtime_error("tracking_cross_track_error");
++    if(std::abs(heading)>.80) throw std::runtime_error("tracking_heading_error");
+   }
+   Pose at(double s) const {
+     s=clip(s,0,arc.back());

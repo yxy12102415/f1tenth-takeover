@@ -1,9 +1,18 @@
 # F1TENTH Takeover
 
-Fixed-route navigation and static-obstacle avoidance on a real F1TENTH vehicle,
-plus a laptop-tested dynamic-obstacle overtaking simulation.
+Fixed-route navigation, obstacle avoidance, and a moving-opponent overtaking
+experiment on a real F1TENTH vehicle. The laptop simulation results are reported
+separately.
 
-**Latest physical checkpoint — 2026-11-17, 381 2.0:** C++ dynamic MPC completed the route around a stationary opponent, with no operator-reported contact. Eight-view LiDAR template association is integrated; return oscillation remains. Full moving-opponent overtaking is not yet qualified. [Current source, settings, matching method and evidence](docs/VEHICLE_PROGRESS_20261117.md) · [Trajectory](results/381_20261117/trajectory_overview.png).
+**Latest field checkpoint (2026-12-08, 381 2.0).** C++ MPPI completed a right-side
+pass of the moving lead and began returning to the reference line. The vehicle
+stopped 45.3 cm short of the endpoint, about 10.4 cm right of the line. The
+on-vehicle run logged an incomplete return and endpoint. [Trajectory and run evidence](results/381_mppi_20261208/) · [Controller and offline planner sources](real_vehicle/candidate_cpp_gpu_20260909/ground_381_2_0_clean_straight_mppi_20261208/).
+
+![381 2.0 moving-opponent MPPI field trajectory](results/381_mppi_20261208/trajectory.png)
+
+**Earlier 381 checkpoint (2026-11-17).** C++ dynamic MPC completed the route
+around a stationary lead, with no operator-reported contact. [Trial and trajectory](results/381_20261117/).
 
 **Historical completed physical result: Dynamic MPC v8, Fitzpatrick, 2026-09-27.** One complete lap with two static obstacles; the operator reported no contact, minimal oscillation, and a natural stop. This is one successful run, not a repeated-trial reliability claim.
 
@@ -33,7 +42,7 @@ improves some passing trials but is not a uniformly faster, stable release.
 
 This simulation recording is separate from the physical v8 result below; it does not establish real-vehicle overtaking performance. [Editing details](media/README.md#simulation-overtaking)
 
-## Field result
+## Fitzpatrick v8 field result
 
 | Measure | Result |
 |---|---:|
@@ -48,7 +57,7 @@ This simulation recording is separate from the physical v8 result below; it does
 
 [Obstacle A](results/fitzpatrick_v8_20260927/obstacle_A_trajectory_en.png) · [Obstacle B](results/fitzpatrick_v8_20260927/obstacle_B_trajectory_en.png) · [Recorded result](results/fitzpatrick_v8_20260927/analysis_summary.json)
 
-## How it works
+## How Fitzpatrick v8 works
 
 1. **Localize:** GPU-assisted particle filtering matches LiDAR against a saved map and uses wheel odometry.
 2. **Detect:** filter known wall returns, cluster additional returns, and confirm obstacles across observations.
@@ -64,7 +73,8 @@ v8 carries lateral velocity/yaw-rate estimates continuously through the dynamic 
 - [Vehicle commands](docs/OPERATIONS.md)
 - [Source/build scope and dependencies](docs/BUILD.md)
 - [Curated real-vehicle source snapshot](real_vehicle/)
-- [Field evidence and English trajectory figures](results/fitzpatrick_v8_20260927/)
+- [Latest 381 moving-opponent trial](results/381_mppi_20261208/)
+- [Fitzpatrick v8 field evidence and English trajectory figures](results/fitzpatrick_v8_20260927/)
 - [Risk-aware following simulation reference](Code/sim_ws/BASELINE_EVALUATION.md)
 - [Laptop dynamic-overtaking setup and operation](docs/LAPTOP_TAKEOVER_SIM.md)
 - [Current 15-trial overtaking report](results/takeover_sim_20261007/REPORT.md)
@@ -86,10 +96,10 @@ These commands build a non-actuating probe and run model tests. They do not laun
 
 | Directory | Purpose |
 |---|---|
-| `real_vehicle/` | Historical v8 and current 381 v5 source snapshots, maps and routes |
+| `real_vehicle/` | Vehicle source snapshots, routes, and 381 MPPI offline replay |
 | `deployment/381_2_0/` | Current compact overtaking sources, diagnostics and selected field evidence |
 | `oppVehicle/` | ESP32 lead-car control; two independent PS4 controllers |
-| `results/` | Selected successful v8 field evidence and English trajectory figures |
+| `results/` | Field evidence, trajectory figures, and recorded completion status |
 | `media/` | Onboard obstacle-avoidance and simulation-overtaking videos with animated README previews |
 | `tools/` | Non-actuating native build and model tests |
 | `docs/` | Status, operation, build, provenance and cleanup records |

@@ -1,5 +1,14 @@
 # Current status
 
+## Vehicle checkpoint (2026-12-08)
+
+The 381 2.0 C++ MPPI candidate completed a moving-opponent right pass and
+started returning to the reference line. The planner rejected the final
+return segment and the vehicle stopped 45.3 cm short of the endpoint.
+Three software scenarios completed the pass, return, and stop. The
+[trial record](../results/381_mppi_20261208/) includes the trajectory and
+criteria for the field and software results.
+
 ## Vehicle checkpoint — 2026-11-17
 
 Current C++ dMPC completed the original 381 2.0 open route past a stationary,

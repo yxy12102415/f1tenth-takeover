@@ -1,0 +1,1642 @@
+{
+  "poses": [
+    [
+      3.2361465410500614,
+      0.019198255013164085,
+      0.17393202658510915
+    ]
+  ],
+  "stamp": 1796770990.721819,
+  "route_prior": true,
+  "hold_terminal_passing_clearance": true,
+  "lead_only_motion_prediction": true,
+  "skip_observed_lead_prediction_guard": true,
+  "relaxed_race_occupancy": true,
+  "occupancies": [
+    {
+      "clear_scans": 0,
+      "fixed_world": true,
+      "has_moved": false,
+      "hits": 1189,
+      "id": 2,
+      "last_quiet_support_stamp": 1796770989.589628,
+      "latest_measured_hull": [
+        [
+          0.8023269506485857,
+          -2.1333879296677063
+        ],
+        [
+          0.8166715891725571,
+          -2.129985859306434
+        ],
+        [
+          0.9004796865370741,
+          -2.109373569299874
+        ],
+        [
+          0.8772895024324296,
+          -2.092726004578072
+        ],
+        [
+          0.8694226929892568,
+          -2.08738660797907
+        ],
+        [
+          0.8593111837995173,
+          -2.0853079853632197
+        ]
+      ],
+      "map_supported": true,
+      "memory_state": "predicted_hold",
+      "motion_confirmation_scans": 0,
+      "motion_policy": "support_translation_300ms_three_scans_with_static_latch",
+      "observation_age_s": 0.8014304637908936,
+      "semantic_role": "unclassified_obstacle",
+      "sensor_x": 2.0970537268073226,
+      "sensor_y": -0.28711923545601115,
+      "stamp": 1796770989.589628,
+      "stationary_history": true,
+      "visibility_hazard": false,
+      "vx": 0,
+      "vy": 0,
+      "xmax": 0.9004796865370741,
+      "xmin": 0.8023269506485857,
+      "ymax": -2.0853079853632197,
+      "ymin": -2.1333879296677063
+    },
+    {
+      "clear_scans": 0,
+      "fixed_world": false,
+      "has_moved": true,
+      "hits": 1209,
+      "id": 4,
+      "last_quiet_support_stamp": 1796770987.8604898,
+      "latest_measured_hull": [
+        [
+          2.830169606819025,
+          0.8871592145618924
+        ],
+        [
+          2.8708684740684247,
+          0.7678561798133393
+        ],
+        [
+          2.89810679251597,
+          0.689386017971335
+        ],
+        [
+          3.0349069773775406,
+          0.32633577610162706
+        ],
+        [
+          3.03666442248951,
+          0.3246623111502861
+        ],
+        [
+          3.051100981975006,
+          0.3212443165356001
+        ],
+        [
+          3.1673953721259194,
+          0.3384360973642101
+        ],
+        [
+          3.215658612526553,
+          0.3468210395909495
+        ],
+        [
+          3.222775019748518,
+          0.3485191482181219
+        ],
+        [
+          3.2575882865112447,
+          0.3579091937480512
+        ],
+        [
+          3.262450302137688,
+          0.3644738719153562
+        ],
+        [
+          3.280000621509522,
+          0.3893553814479249
+        ],
+        [
+          3.295611964892115,
+          0.412895933680976
+        ],
+        [
+          3.295147264839534,
+          0.42534334597634016
+        ]
+      ],
+      "lead_body_reference_required": true,
+      "lead_motion_prior": "constant_heading_straight",
+      "lead_route_aligned": true,
+      "lead_speed_interval_required": true,
+      "map_supported": false,
+      "memory_state": "observed",
+      "motion_confirmation_scans": 0,
+      "motion_policy": "support_translation_300ms_three_scans_with_static_latch",
+      "observation_age_s": 0,
+      "semantic_role": "lead_vehicle",
+      "sensor_x": 3.100765830171291,
+      "sensor_y": 0.017274907177390046,
+      "stamp": 1796770990.3910584,
+      "stationary_history": false,
+      "straight_prior_measured_vx": 0.704733884945076,
+      "straight_prior_measured_vy": 0.019387632212537594,
+      "velocity_before_route_prior": [
+        0.7145875898821958,
+        0.020504196276529253
+      ],
+      "visibility_hazard": false,
+      "vx": 0.6913402550272676,
+      "vy": 0.10640744282877718,
+      "xmax": 3.303450026716764,
+      "xmin": 2.830169606819025,
+      "ymax": 0.9001943020983246,
+      "ymin": 0.3118231286696214
+    },
+    {
+      "clear_scans": 0,
+      "fixed_world": false,
+      "has_moved": true,
+      "hits": 25,
+      "id": 55,
+      "latest_measured_hull": [
+        [
+          3.8409211946417168,
+          1.8617907511849485
+        ],
+        [
+          3.8483910168553344,
+          1.761654171526776
+        ],
+        [
+          3.978896286737092,
+          1.3970214929551772
+        ],
+        [
+          3.985219322230423,
+          1.388736889944872
+        ],
+        [
+          3.9959279477937555,
+          1.3844800501648338
+        ],
+        [
+          4.007373141714326,
+          1.38083265789511
+        ],
+        [
+          4.020306455366789,
+          1.3784536507403529
+        ],
+        [
+          4.091461061320538,
+          1.4279135033902988
+        ],
+        [
+          4.06607593357593,
+          1.6663471646426995
+        ],
+        [
+          3.9696679395388506,
+          1.7827794833072663
+        ],
+        [
+          3.893897824790291,
+          1.8546451811454934
+        ],
+        [
+          3.8591947367286785,
+          1.8666397236096062
+        ]
+      ],
+      "map_supported": false,
+      "memory_state": "predicted_hold",
+      "motion_confirmation_scans": 0,
+      "motion_policy": "support_translation_300ms_three_scans_with_static_latch",
+      "observation_age_s": 0.650754451751709,
+      "semantic_role": "unclassified_moving_obstacle",
+      "sensor_x": 2.2392438352394057,
+      "sensor_y": -0.2242414245825497,
+      "stamp": 1796770989.740304,
+      "stationary_history": false,
+      "visibility_hazard": false,
+      "vx": 0.06622499806938727,
+      "vy": -0.17857191634943503,
+      "xmax": 4.167934251678053,
+      "xmin": 3.8312035622976035,
+      "ymax": 2.172194918700564,
+      "ymin": 1.3784536507403529
+    },
+    {
+      "clear_scans": 0,
+      "fixed_world": true,
+      "has_moved": false,
+      "hits": 15,
+      "id": 66,
+      "last_quiet_support_stamp": 1796770990.3910584,
+      "latest_measured_hull": [
+        [
+          5.812884218931343,
+          -0.7589051008975138
+        ],
+        [
+          5.868523852742349,
+          -0.722820075334369
+        ],
+        [
+          6.308709801522445,
+          -0.3040836606075301
+        ],
+        [
+          6.81913931138545,
+          0.18153624805470633
+        ],
+        [
+          6.980229119082782,
+          0.34164000055471394
+        ],
+        [
+          6.957682519322736,
+          0.3228143125667002
+        ],
+        [
+          6.855606803398603,
+          0.23242520080743906
+        ],
+        [
+          6.517224791586905,
+          -0.08535085769297504
+        ],
+        [
+          5.967304031161088,
+          -0.6035698857761382
+        ],
+        [
+          5.819132689236083,
+          -0.7478766801767217
+        ]
+      ],
+      "map_supported": true,
+      "memory_state": "observed",
+      "motion_confirmation_scans": 0,
+      "motion_policy": "support_translation_300ms_three_scans_with_static_latch",
+      "observation_age_s": 0,
+      "semantic_role": "unclassified_obstacle",
+      "sensor_x": 3.100765830171291,
+      "sensor_y": 0.017274907177390046,
+      "shape_model": "extended_measured_convex_support",
+      "stamp": 1796770990.3910584,
+      "stationary_history": true,
+      "support_hull": [
+        [
+          5.812884218931343,
+          -0.7589051008975138
+        ],
+        [
+          5.868523852742349,
+          -0.722820075334369
+        ],
+        [
+          6.308709801522445,
+          -0.3040836606075301
+        ],
+        [
+          6.81913931138545,
+          0.18153624805470633
+        ],
+        [
+          6.980229119082782,
+          0.34164000055471394
+        ],
+        [
+          6.957682519322736,
+          0.3228143125667002
+        ],
+        [
+          6.855606803398603,
+          0.23242520080743906
+        ],
+        [
+          6.517224791586905,
+          -0.08535085769297504
+        ],
+        [
+          5.967304031161088,
+          -0.6035698857761382
+        ],
+        [
+          5.819132689236083,
+          -0.7478766801767217
+        ]
+      ],
+      "visibility_hazard": false,
+      "vx": 0,
+      "vy": 0,
+      "xmax": 6.980229119082782,
+      "xmin": 5.812884218931343,
+      "ymax": 0.34164000055471394,
+      "ymin": -0.7589051008975138
+    },
+    {
+      "clear_scans": 0,
+      "fixed_world": true,
+      "has_moved": false,
+      "hits": 9,
+      "id": 73,
+      "last_quiet_support_stamp": 1796770989.589628,
+      "latest_measured_hull": [
+        [
+          1.5899916759873263,
+          -1.4939204272708557
+        ],
+        [
+          1.6983157318098059,
+          -1.2972696880004126
+        ],
+        [
+          1.6842620670661523,
+          -1.3067285224381462
+        ],
+        [
+          1.6597139184320373,
+          -1.3539570325989274
+        ],
+        [
+          1.6270793631637424,
+          -1.4194619301641693
+        ]
+      ],
+      "map_supported": true,
+      "memory_state": "predicted_hold",
+      "motion_confirmation_scans": 0,
+      "motion_policy": "support_translation_300ms_three_scans_with_static_latch",
+      "observation_age_s": 0.8014304637908936,
+      "semantic_role": "unclassified_obstacle",
+      "sensor_x": 2.0970537268073226,
+      "sensor_y": -0.28711923545601115,
+      "stamp": 1796770989.589628,
+      "stationary_history": true,
+      "visibility_hazard": false,
+      "vx": 0,
+      "vy": 0,
+      "xmax": 1.6983157318098059,
+      "xmin": 1.5899916759873263,
+      "ymax": -1.2972696880004126,
+      "ymin": -1.4939204272708557
+    },
+    {
+      "clear_scans": 0,
+      "fixed_world": true,
+      "has_moved": false,
+      "hits": 9,
+      "id": 76,
+      "last_quiet_support_stamp": 1796770990.1906464,
+      "latest_measured_hull": [
+        [
+          6.964098298072729,
+          1.6390094194701803
+        ],
+        [
+          6.971375681949189,
+          1.6207822996996755
+        ],
+        [
+          6.999057953882048,
+          1.6105472237326326
+        ]
+      ],
+      "map_supported": true,
+      "memory_state": "predicted_hold",
+      "motion_confirmation_scans": 0,
+      "motion_policy": "support_translation_300ms_three_scans_with_static_latch",
+      "observation_age_s": 0.20041203498840332,
+      "semantic_role": "unclassified_obstacle",
+      "sensor_x": 2.7903954431039852,
+      "sensor_y": -0.03795503527309324,
+      "stamp": 1796770990.1906464,
+      "stationary_history": true,
+      "visibility_hazard": false,
+      "vx": 0,
+      "vy": 0,
+      "xmax": 6.999057953882048,
+      "xmin": 6.964098298072729,
+      "ymax": 1.6390094194701803,
+      "ymin": 1.6105472237326326
+    },
+    {
+      "clear_scans": 0,
+      "fixed_world": false,
+      "has_moved": false,
+      "hits": 6,
+      "id": 78,
+      "latest_measured_hull": [
+        [
+          3.831019600757349,
+          2.169585036619626
+        ],
+        [
+          3.9827524681289868,
+          2.2342536556675143
+        ],
+        [
+          4.059099011290873,
+          2.3091545662305957
+        ],
+        [
+          3.863816684502205,
+          2.1913755950064613
+        ]
+      ],
+      "map_supported": false,
+      "memory_state": "predicted_hold",
+      "motion_confirmation_scans": 1,
+      "motion_policy": "support_translation_300ms_three_scans_with_static_latch",
+      "observation_age_s": 0.9015176296234131,
+      "semantic_role": "unclassified_moving_obstacle",
+      "sensor_x": 2.0155120630575234,
+      "sensor_y": -0.30482265324820024,
+      "stamp": 1796770989.4895408,
+      "stationary_history": false,
+      "visibility_hazard": false,
+      "vx": -0.10813842550430904,
+      "vy": -0.11085686137578725,
+      "xmax": 4.124330407151171,
+      "xmin": 3.803310855256069,
+      "ymax": 2.3992583056667547,
+      "ymin": 2.169585036619626
+    },
+    {
+      "clear_scans": 0,
+      "fixed_world": true,
+      "has_moved": false,
+      "hits": 8,
+      "id": 83,
+      "last_quiet_support_stamp": 1796770989.990015,
+      "latest_measured_hull": [
+        [
+          6.994395418513234,
+          1.5117149682788666
+        ],
+        [
+          7.043231856126946,
+          1.4182046376589732
+        ],
+        [
+          7.2985864423346,
+          1.0950645413773326
+        ],
+        [
+          7.373746880398782,
+          1.001685035149474
+        ],
+        [
+          7.395195017359033,
+          0.9841873540145458
+        ],
+        [
+          7.26884744034983,
+          1.1764413789613122
+        ]
+      ],
+      "map_supported": true,
+      "memory_state": "predicted_hold",
+      "motion_confirmation_scans": 0,
+      "motion_policy": "support_translation_300ms_three_scans_with_static_latch",
+      "observation_age_s": 0.4010434150695801,
+      "semantic_role": "unclassified_obstacle",
+      "sensor_x": 2.5043759591041725,
+      "sensor_y": -0.12491705958301494,
+      "stamp": 1796770989.990015,
+      "stationary_history": true,
+      "visibility_hazard": false,
+      "vx": 0,
+      "vy": 0,
+      "xmax": 7.395195017359033,
+      "xmin": 6.994395418513234,
+      "ymax": 1.5117149682788666,
+      "ymin": 0.9841873540145458
+    },
+    {
+      "clear_scans": 0,
+      "fixed_world": true,
+      "has_moved": false,
+      "hits": 13,
+      "id": 84,
+      "last_quiet_support_stamp": 1796770990.3910584,
+      "latest_measured_hull": [
+        [
+          3.86697341160109,
+          1.4909936681738643
+        ],
+        [
+          3.873238416788824,
+          1.4718865238223517
+        ],
+        [
+          3.8814694842966304,
+          1.4720267348140235
+        ],
+        [
+          3.9248018722342812,
+          1.4904715943295817
+        ],
+        [
+          3.877743260713329,
+          1.5607418576935068
+        ]
+      ],
+      "map_supported": false,
+      "memory_state": "observed",
+      "motion_confirmation_scans": 0,
+      "motion_policy": "support_translation_300ms_three_scans_with_static_latch",
+      "observation_age_s": 0,
+      "semantic_role": "unclassified_obstacle",
+      "sensor_x": 3.100765830171291,
+      "sensor_y": 0.017274907177390046,
+      "stamp": 1796770990.3910584,
+      "stationary_history": true,
+      "visibility_hazard": false,
+      "vx": 0,
+      "vy": 0,
+      "xmax": 4.066682694228514,
+      "xmin": 3.86697341160109,
+      "ymax": 1.6397023378042903,
+      "ymin": 1.3659924266805084
+    },
+    {
+      "clear_scans": 0,
+      "fixed_world": false,
+      "has_moved": false,
+      "hits": 12,
+      "id": 89,
+      "latest_measured_hull": [
+        [
+          1.9795319768772688,
+          0.7307702723255974
+        ],
+        [
+          2.0575330320987524,
+          0.6875475029747007
+        ],
+        [
+          2.120033017204132,
+          0.6534542990865684
+        ],
+        [
+          2.141222751444635,
+          0.645674443495261
+        ],
+        [
+          2.1356321029982266,
+          0.6553703255007763
+        ],
+        [
+          2.053586503500477,
+          0.7162000219883404
+        ]
+      ],
+      "map_supported": false,
+      "memory_state": "observed",
+      "motion_confirmation_scans": 0,
+      "motion_policy": "support_translation_300ms_three_scans_with_static_latch",
+      "observation_age_s": 0,
+      "semantic_role": "unclassified_moving_obstacle",
+      "sensor_x": 3.100765830171291,
+      "sensor_y": 0.017274907177390046,
+      "stamp": 1796770990.3910584,
+      "stationary_history": false,
+      "visibility_hazard": false,
+      "vx": -0.1428068185317109,
+      "vy": -0.003560973176034889,
+      "xmax": 2.1811307553688417,
+      "xmin": 1.9176192924041808,
+      "ymax": 0.8884607478401181,
+      "ymin": 0.645674443495261
+    },
+    {
+      "clear_scans": 0,
+      "fixed_world": false,
+      "has_moved": false,
+      "hits": 4,
+      "id": 92,
+      "latest_measured_hull": [
+        [
+          -1.6729983750390778,
+          1.821125962349483
+        ],
+        [
+          -1.6726162018004613,
+          1.799039961602313
+        ],
+        [
+          -1.5744381997929104,
+          1.9031304286003428
+        ],
+        [
+          -1.600301533980359,
+          1.8945412852265995
+        ],
+        [
+          -1.636853596406275,
+          1.8691377944592746
+        ],
+        [
+          -1.6651964048689534,
+          1.8392645517480308
+        ]
+      ],
+      "map_supported": true,
+      "memory_state": "predicted_hold",
+      "motion_confirmation_scans": 0,
+      "motion_policy": "support_translation_300ms_three_scans_with_static_latch",
+      "observation_age_s": 0.5007920265197754,
+      "semantic_role": "unclassified_obstacle",
+      "sensor_x": 2.386859358438177,
+      "sensor_y": -0.1635444552781395,
+      "stamp": 1796770989.8902664,
+      "stationary_history": true,
+      "visibility_hazard": false,
+      "vx": 0,
+      "vy": 0,
+      "xmax": -1.5744381997929104,
+      "xmin": -1.6729983750390778,
+      "ymax": 1.9031304286003428,
+      "ymin": 1.799039961602313
+    },
+    {
+      "clear_scans": 0,
+      "fixed_world": true,
+      "has_moved": false,
+      "hits": 8,
+      "id": 94,
+      "last_quiet_support_stamp": 1796770990.3910584,
+      "latest_measured_hull": [
+        [
+          3.743307007024368,
+          -2.080527958002415
+        ],
+        [
+          3.8005432021080336,
+          -2.0705745129981126
+        ],
+        [
+          3.7792018129528886,
+          -2.067092678596199
+        ],
+        [
+          3.7691845475389645,
+          -2.067176325713738
+        ],
+        [
+          3.76038432495906,
+          -2.071026721409709
+        ]
+      ],
+      "map_supported": false,
+      "memory_state": "observed",
+      "motion_confirmation_scans": 0,
+      "motion_policy": "support_translation_300ms_three_scans_with_static_latch",
+      "observation_age_s": 0,
+      "semantic_role": "unclassified_obstacle",
+      "sensor_x": 3.100765830171291,
+      "sensor_y": 0.017274907177390046,
+      "stamp": 1796770990.3910584,
+      "stationary_history": true,
+      "visibility_hazard": false,
+      "vx": 0,
+      "vy": 0,
+      "xmax": 3.902296759220958,
+      "xmin": 3.6745955325357205,
+      "ymax": -2.0569039444127006,
+      "ymin": -2.2690168027573985
+    },
+    {
+      "clear_scans": 0,
+      "fixed_world": false,
+      "has_moved": false,
+      "hits": 3,
+      "id": 97,
+      "latest_measured_hull": [
+        [
+          1.853883488737786,
+          0.8813196427649006
+        ],
+        [
+          1.858369425977248,
+          0.8702110612157408
+        ],
+        [
+          1.8717066524107642,
+          0.8453676059592253
+        ],
+        [
+          1.8711971870578956,
+          0.8535343871461106
+        ],
+        [
+          1.8568459677079625,
+          0.8873251333348809
+        ]
+      ],
+      "map_supported": true,
+      "memory_state": "observed",
+      "motion_confirmation_scans": 0,
+      "motion_policy": "support_translation_300ms_three_scans_with_static_latch",
+      "observation_age_s": 0,
+      "semantic_role": "unclassified_obstacle",
+      "sensor_x": 3.100765830171291,
+      "sensor_y": 0.017274907177390046,
+      "stamp": 1796770990.3910584,
+      "stationary_history": false,
+      "visibility_hazard": false,
+      "vx": 0,
+      "vy": 0,
+      "xmax": 1.8717066524107642,
+      "xmin": 1.853883488737786,
+      "ymax": 0.8873251333348809,
+      "ymin": 0.8453676059592253
+    },
+    {
+      "clear_scans": 0,
+      "fixed_world": false,
+      "has_moved": false,
+      "hits": 4,
+      "id": 99,
+      "latest_measured_hull": [
+        [
+          2.7149332843705154,
+          1.242090906529611
+        ],
+        [
+          2.779225908770073,
+          1.288118883194784
+        ],
+        [
+          2.7693088633875127,
+          1.3074992408500126
+        ],
+        [
+          2.760906541110139,
+          1.3189972625760515
+        ],
+        [
+          2.748617295788981,
+          1.320383173484576
+        ],
+        [
+          2.7397043214892016,
+          1.3070493988554763
+        ]
+      ],
+      "map_supported": true,
+      "memory_state": "observed",
+      "motion_confirmation_scans": 0,
+      "motion_policy": "support_translation_300ms_three_scans_with_static_latch",
+      "observation_age_s": 0.05030488967895508,
+      "semantic_role": "unclassified_obstacle",
+      "sensor_x": 3.0435685477676477,
+      "sensor_y": 0.010172158050166809,
+      "stamp": 1796770990.3407536,
+      "stationary_history": true,
+      "visibility_hazard": false,
+      "vx": 0,
+      "vy": 0,
+      "xmax": 2.779225908770073,
+      "xmin": 2.7149332843705154,
+      "ymax": 1.320383173484576,
+      "ymin": 1.242090906529611
+    },
+    {
+      "clear_scans": 0,
+      "fixed_world": false,
+      "has_moved": false,
+      "hits": 2,
+      "id": 100,
+      "latest_measured_hull": [
+        [
+          6.169343915300985,
+          -0.5057339337778962
+        ],
+        [
+          6.227126184595885,
+          -0.4564577388725296
+        ],
+        [
+          6.294807417590702,
+          -0.3918359999094622
+        ],
+        [
+          6.274223265450069,
+          -0.40411970577073675
+        ],
+        [
+          6.178419884289628,
+          -0.49276650317842235
+        ]
+      ],
+      "map_supported": true,
+      "memory_state": "predicted_hold",
+      "motion_confirmation_scans": 0,
+      "motion_policy": "support_translation_300ms_three_scans_with_static_latch",
+      "observation_age_s": 0.1003715991973877,
+      "semantic_role": "unclassified_obstacle",
+      "sensor_x": 2.9581753495408196,
+      "sensor_y": -0.004838293675291025,
+      "stamp": 1796770990.2906868,
+      "stationary_history": false,
+      "visibility_hazard": false,
+      "vx": 0,
+      "vy": 0,
+      "xmax": 6.294807417590702,
+      "xmin": 6.169343915300985,
+      "ymax": -0.3918359999094622,
+      "ymin": -0.5057339337778962
+    },
+    {
+      "clear_scans": 0,
+      "fixed_world": false,
+      "has_moved": false,
+      "hits": 4,
+      "id": 101,
+      "latest_measured_hull": [
+        [
+          7.111556836653413,
+          0.4586129532802224
+        ],
+        [
+          7.230845156708544,
+          0.5631685183984128
+        ],
+        [
+          7.513193086228315,
+          0.8374145030445739
+        ],
+        [
+          7.466548081950418,
+          0.8090529921951305
+        ],
+        [
+          7.122508650307992,
+          0.47758735104428596
+        ]
+      ],
+      "map_supported": true,
+      "memory_state": "observed",
+      "motion_confirmation_scans": 0,
+      "motion_policy": "support_translation_300ms_three_scans_with_static_latch",
+      "observation_age_s": 0,
+      "semantic_role": "unclassified_obstacle",
+      "sensor_x": 3.100765830171291,
+      "sensor_y": 0.017274907177390046,
+      "stamp": 1796770990.3910584,
+      "stationary_history": true,
+      "visibility_hazard": false,
+      "vx": 0,
+      "vy": 0,
+      "xmax": 7.513193086228315,
+      "xmin": 7.111556836653413,
+      "ymax": 0.8374145030445739,
+      "ymin": 0.4586129532802224
+    },
+    {
+      "clear_scans": 0,
+      "fixed_world": false,
+      "has_moved": false,
+      "hits": 2,
+      "id": 102,
+      "latest_measured_hull": [
+        [
+          5.565207321865685,
+          3.232415664923794
+        ],
+        [
+          5.5940886354343675,
+          3.183383414447854
+        ],
+        [
+          5.597477300878893,
+          3.2163054703510214
+        ],
+        [
+          5.585942241209621,
+          3.230332728555159
+        ]
+      ],
+      "map_supported": true,
+      "memory_state": "observed",
+      "motion_confirmation_scans": 0,
+      "motion_policy": "support_translation_300ms_three_scans_with_static_latch",
+      "observation_age_s": 0,
+      "semantic_role": "unclassified_obstacle",
+      "sensor_x": 3.100765830171291,
+      "sensor_y": 0.017274907177390046,
+      "stamp": 1796770990.3910584,
+      "stationary_history": false,
+      "visibility_hazard": false,
+      "vx": 0,
+      "vy": 0,
+      "xmax": 5.597477300878893,
+      "xmin": 5.565207321865685,
+      "ymax": 3.232415664923794,
+      "ymin": 3.183383414447854
+    },
+    {
+      "clear_scans": 0,
+      "fixed_world": false,
+      "has_moved": false,
+      "hits": 1,
+      "id": 103,
+      "latest_measured_hull": [
+        [
+          6.839596038396666,
+          0.10589397916538723
+        ],
+        [
+          6.913748493783417,
+          0.15985225397441294
+        ],
+        [
+          6.997119978117501,
+          0.23399704324137888
+        ],
+        [
+          7.039778696811156,
+          0.27228220538695574
+        ],
+        [
+          7.014003348011125,
+          0.2527588744450157
+        ]
+      ],
+      "map_supported": true,
+      "memory_state": "predicted_hold",
+      "motion_confirmation_scans": 0,
+      "motion_policy": "support_translation_300ms_three_scans_with_static_latch",
+      "observation_age_s": 0.1003715991973877,
+      "semantic_role": "unclassified_obstacle",
+      "sensor_x": 2.9581753495408196,
+      "sensor_y": -0.004838293675291025,
+      "stamp": 1796770990.2906868,
+      "stationary_history": false,
+      "visibility_hazard": false,
+      "vx": 0,
+      "vy": 0,
+      "xmax": 7.039778696811156,
+      "xmin": 6.839596038396666,
+      "ymax": 0.27228220538695574,
+      "ymin": 0.10589397916538723
+    },
+    {
+      "clear_scans": 0,
+      "fixed_world": false,
+      "has_moved": false,
+      "hits": 2,
+      "id": 104,
+      "latest_measured_hull": [
+        [
+          5.546046893179984,
+          -1.0066399546369238
+        ],
+        [
+          5.565997909921201,
+          -0.9898002448594952
+        ],
+        [
+          5.665943032601723,
+          -0.9022306123159364
+        ],
+        [
+          5.789083743206672,
+          -0.7903112240996616
+        ],
+        [
+          5.77214409537152,
+          -0.7979471903676697
+        ],
+        [
+          5.724217033409486,
+          -0.8336464852541197
+        ],
+        [
+          5.621834421021248,
+          -0.9238383049852117
+        ],
+        [
+          5.55049127305576,
+          -0.9959606902221699
+        ]
+      ],
+      "map_supported": true,
+      "memory_state": "observed",
+      "motion_confirmation_scans": 0,
+      "motion_policy": "support_translation_300ms_three_scans_with_static_latch",
+      "observation_age_s": 0,
+      "semantic_role": "unclassified_obstacle",
+      "sensor_x": 3.100765830171291,
+      "sensor_y": 0.017274907177390046,
+      "stamp": 1796770990.3910584,
+      "stationary_history": false,
+      "visibility_hazard": false,
+      "vx": 0,
+      "vy": 0,
+      "xmax": 5.789083743206672,
+      "xmin": 5.546046893179984,
+      "ymax": -0.7903112240996616,
+      "ymin": -1.0066399546369238
+    },
+    {
+      "clear_scans": 0,
+      "fixed_world": false,
+      "has_moved": false,
+      "hits": 1,
+      "id": 105,
+      "latest_measured_hull": [
+        [
+          5.199127932528012,
+          3.5837746733493137
+        ],
+        [
+          5.202409175246972,
+          3.5539527216267968
+        ],
+        [
+          5.244346373726405,
+          3.5193168850417114
+        ]
+      ],
+      "map_supported": true,
+      "memory_state": "observed",
+      "motion_confirmation_scans": 0,
+      "motion_policy": "support_translation_300ms_three_scans_with_static_latch",
+      "observation_age_s": 0,
+      "semantic_role": "unclassified_obstacle",
+      "sensor_x": 3.100765830171291,
+      "sensor_y": 0.017274907177390046,
+      "stamp": 1796770990.3910584,
+      "stationary_history": false,
+      "visibility_hazard": false,
+      "vx": 0,
+      "vy": 0,
+      "xmax": 5.244346373726405,
+      "xmin": 5.199127932528012,
+      "ymax": 3.5837746733493137,
+      "ymin": 3.5193168850417114
+    },
+    {
+      "clear_scans": 0,
+      "fixed_world": true,
+      "has_moved": false,
+      "hits": 4,
+      "id": 13,
+      "latest_measured_hull": [
+        [
+          2.1559633788164376,
+          -1.185199549944464
+        ],
+        [
+          2.1626347432314352,
+          -1.175640237197981
+        ],
+        [
+          2.1665417361441457,
+          -1.1647924941391172
+        ]
+      ],
+      "map_supported": true,
+      "memory_state": "occluded_static",
+      "motion_confirmation_scans": 0,
+      "motion_policy": "support_translation_300ms_three_scans_with_static_latch",
+      "observation_age_s": 64.97380781173706,
+      "semantic_role": "unclassified_obstacle",
+      "sensor_x": -0.22546641808248785,
+      "sensor_y": -0.06673929439478579,
+      "stamp": 1796770925.4172506,
+      "stationary_history": true,
+      "visibility_hazard": true,
+      "vx": 0,
+      "vy": 0,
+      "xmax": 2.1665417361441457,
+      "xmin": 2.1559633788164376,
+      "ymax": -1.1647924941391172,
+      "ymin": -1.185199549944464
+    },
+    {
+      "clear_scans": 0,
+      "fixed_world": true,
+      "has_moved": false,
+      "hits": 11,
+      "id": 10,
+      "last_quiet_support_stamp": 1796770925.6196716,
+      "latest_measured_hull": [
+        [
+          -2.0899242061512577,
+          1.1232180494663033
+        ],
+        [
+          -2.042540098129559,
+          1.1608905275701693
+        ],
+        [
+          -2.0263952977016952,
+          1.1845153728019038
+        ],
+        [
+          -2.083058444171964,
+          1.1302424866949548
+        ]
+      ],
+      "map_supported": true,
+      "memory_state": "occluded_static",
+      "motion_confirmation_scans": 0,
+      "motion_policy": "support_translation_300ms_three_scans_with_static_latch",
+      "observation_age_s": 64.77138686180115,
+      "semantic_role": "unclassified_obstacle",
+      "sensor_x": -0.22968822347921702,
+      "sensor_y": -0.060651348869464494,
+      "stamp": 1796770925.6196716,
+      "stationary_history": true,
+      "visibility_hazard": true,
+      "vx": 0,
+      "vy": 0,
+      "xmax": -2.0263952977016952,
+      "xmin": -2.0899242061512577,
+      "ymax": 1.1845153728019038,
+      "ymin": 1.1232180494663033
+    },
+    {
+      "clear_scans": 0,
+      "fixed_world": true,
+      "has_moved": false,
+      "hits": 12,
+      "id": 9,
+      "last_quiet_support_stamp": 1796770925.6930206,
+      "latest_measured_hull": [
+        [
+          -0.9479561286609306,
+          2.122749302963206
+        ],
+        [
+          -0.9310760003812842,
+          2.1355669028068105
+        ],
+        [
+          -0.9396911935128871,
+          2.129649859353203
+        ]
+      ],
+      "map_supported": true,
+      "memory_state": "occluded_static",
+      "motion_confirmation_scans": 0,
+      "motion_policy": "support_translation_300ms_three_scans_with_static_latch",
+      "observation_age_s": 64.69803786277771,
+      "semantic_role": "unclassified_obstacle",
+      "sensor_x": -0.23393710795849254,
+      "sensor_y": -0.0520375820552526,
+      "stamp": 1796770925.6930206,
+      "stationary_history": true,
+      "visibility_hazard": true,
+      "vx": 0,
+      "vy": 0,
+      "xmax": -0.9310760003812842,
+      "xmin": -0.9479561286609306,
+      "ymax": 2.1355669028068105,
+      "ymin": 2.122749302963206
+    },
+    {
+      "clear_scans": 0,
+      "fixed_world": true,
+      "has_moved": false,
+      "hits": 21,
+      "id": 7,
+      "last_quiet_support_stamp": 1796770926.1697874,
+      "latest_measured_hull": [
+        [
+          -1.6939183895631387,
+          1.4790601526944445
+        ],
+        [
+          -1.6731073073526346,
+          1.4835749451039009
+        ],
+        [
+          -1.6852248397867884,
+          1.4831666561145032
+        ]
+      ],
+      "map_supported": true,
+      "memory_state": "occluded_static",
+      "motion_confirmation_scans": 0,
+      "motion_policy": "support_translation_300ms_three_scans_with_static_latch",
+      "observation_age_s": 64.22127103805542,
+      "semantic_role": "unclassified_obstacle",
+      "sensor_x": -0.24941348029960486,
+      "sensor_y": -0.038316098269834946,
+      "stamp": 1796770926.1697874,
+      "stationary_history": true,
+      "visibility_hazard": true,
+      "vx": 0,
+      "vy": 0,
+      "xmax": -1.6731073073526346,
+      "xmin": -1.6939183895631387,
+      "ymax": 1.4835749451039009,
+      "ymin": 1.4790601526944445
+    },
+    {
+      "clear_scans": 0,
+      "fixed_world": true,
+      "has_moved": false,
+      "hits": 1189,
+      "id": 6,
+      "last_quiet_support_stamp": 1796770988.3116975,
+      "latest_measured_hull": [
+        [
+          -0.4761044209466062,
+          1.5604467775065693
+        ],
+        [
+          -0.4632311228241016,
+          1.5572883730834386
+        ],
+        [
+          -0.45497495366262475,
+          1.5606168367836073
+        ]
+      ],
+      "map_supported": true,
+      "memory_state": "occluded_static",
+      "motion_confirmation_scans": 0,
+      "motion_policy": "support_translation_300ms_three_scans_with_static_latch",
+      "observation_age_s": 2.0793609619140625,
+      "semantic_role": "unclassified_obstacle",
+      "sensor_x": 0.6794648779545104,
+      "sensor_y": -0.07070631420814694,
+      "stamp": 1796770988.3116975,
+      "stationary_history": true,
+      "visibility_hazard": true,
+      "vx": 0,
+      "vy": 0,
+      "xmax": -0.45497495366262475,
+      "xmin": -0.4761044209466062,
+      "ymax": 1.5606168367836073,
+      "ymin": 1.5572883730834386
+    },
+    {
+      "clear_scans": 0,
+      "fixed_world": true,
+      "has_moved": false,
+      "hits": 7,
+      "id": 65,
+      "latest_measured_hull": [
+        [
+          3.264120261312993,
+          -4.335640051659388
+        ],
+        [
+          3.327831494654378,
+          -4.407859453933223
+        ],
+        [
+          3.3594983661646554,
+          -4.421132127393782
+        ],
+        [
+          3.368687981950343,
+          -4.394164502817281
+        ]
+      ],
+      "map_supported": true,
+      "memory_state": "occluded_static",
+      "motion_confirmation_scans": 0,
+      "motion_policy": "support_translation_300ms_three_scans_with_static_latch",
+      "observation_age_s": 1.7787063121795654,
+      "semantic_role": "unclassified_obstacle",
+      "sensor_x": 0.9789503640258421,
+      "sensor_y": -0.16688528341388587,
+      "stamp": 1796770988.6123521,
+      "stationary_history": true,
+      "visibility_hazard": true,
+      "vx": 0,
+      "vy": 0,
+      "xmax": 3.368687981950343,
+      "xmin": 3.264120261312993,
+      "ymax": -4.335640051659388,
+      "ymin": -4.421132127393782
+    },
+    {
+      "clear_scans": 0,
+      "fixed_world": true,
+      "has_moved": false,
+      "hits": 1195,
+      "id": 3,
+      "last_quiet_support_stamp": 1796770988.9130526,
+      "latest_measured_hull": [
+        [
+          1.453471868014548,
+          -2.4344444652753814
+        ],
+        [
+          1.4639976717663519,
+          -2.452840613743587
+        ],
+        [
+          1.5178818224751092,
+          -2.5300775759618155
+        ],
+        [
+          1.5290536803792505,
+          -2.5451659094589836
+        ],
+        [
+          1.5515102316914569,
+          -2.572190234846102
+        ],
+        [
+          1.4954142151277872,
+          -2.492758928555184
+        ]
+      ],
+      "map_supported": true,
+      "memory_state": "occluded_static",
+      "motion_confirmation_scans": 0,
+      "motion_policy": "support_translation_300ms_three_scans_with_static_latch",
+      "observation_age_s": 1.4780058860778809,
+      "semantic_role": "unclassified_obstacle",
+      "sensor_x": 1.3283173419973322,
+      "sensor_y": -0.2951023088407121,
+      "stamp": 1796770988.9130526,
+      "stationary_history": true,
+      "visibility_hazard": true,
+      "vx": 0,
+      "vy": 0,
+      "xmax": 1.5515102316914569,
+      "xmin": 1.453471868014548,
+      "ymax": -2.4344444652753814,
+      "ymin": -2.572190234846102
+    },
+    {
+      "clear_scans": 0,
+      "fixed_world": true,
+      "has_moved": false,
+      "hits": 12,
+      "id": 63,
+      "last_quiet_support_stamp": 1796770988.9130526,
+      "latest_measured_hull": [
+        [
+          -0.5115276418730033,
+          -1.4829872721064223
+        ],
+        [
+          -0.49882114037517167,
+          -1.5204859940764244
+        ],
+        [
+          -0.4888837797903156,
+          -1.5369481019341147
+        ],
+        [
+          -0.36481997260404686,
+          -1.6587599424553248
+        ],
+        [
+          -0.35730158731504535,
+          -1.6648732849038603
+        ],
+        [
+          -0.34666892322992715,
+          -1.6684109165714223
+        ],
+        [
+          -0.3115885535709373,
+          -1.663752849814603
+        ],
+        [
+          -0.3705677736619666,
+          -1.5682550753851623
+        ]
+      ],
+      "map_supported": true,
+      "memory_state": "occluded_static",
+      "motion_confirmation_scans": 0,
+      "motion_policy": "support_translation_300ms_three_scans_with_static_latch",
+      "observation_age_s": 1.4780058860778809,
+      "semantic_role": "unclassified_obstacle",
+      "sensor_x": 1.3283173419973322,
+      "sensor_y": -0.2951023088407121,
+      "stamp": 1796770988.9130526,
+      "stationary_history": true,
+      "visibility_hazard": true,
+      "vx": 0,
+      "vy": 0,
+      "xmax": -0.3115885535709373,
+      "xmin": -0.5115276418730033,
+      "ymax": -1.4829872721064223,
+      "ymin": -1.6684109165714223
+    },
+    {
+      "clear_scans": 0,
+      "fixed_world": true,
+      "has_moved": false,
+      "hits": 1197,
+      "id": 1,
+      "last_quiet_support_stamp": 1796770989.2641754,
+      "latest_measured_hull": [
+        [
+          0.10107505063022515,
+          -1.7713368927111985
+        ],
+        [
+          0.10720160978454851,
+          -1.7785445802639503
+        ],
+        [
+          0.11866331702130783,
+          -1.7811571267238797
+        ],
+        [
+          0.48025611287837866,
+          -1.8508905833631308
+        ],
+        [
+          0.48299702926084676,
+          -1.8347457304554569
+        ],
+        [
+          0.48087477480739915,
+          -1.8115995433726866
+        ],
+        [
+          0.47705093099860996,
+          -1.7907577984584537
+        ],
+        [
+          0.4715400930254643,
+          -1.7844236303588246
+        ],
+        [
+          0.46538441351776005,
+          -1.7788056083161554
+        ],
+        [
+          0.4578954565070905,
+          -1.7746291614860707
+        ],
+        [
+          0.26235971919753975,
+          -1.6918335954081818
+        ],
+        [
+          0.2332992009664272,
+          -1.705739336630372
+        ]
+      ],
+      "map_supported": true,
+      "memory_state": "occluded_static",
+      "motion_confirmation_scans": 0,
+      "motion_policy": "support_translation_300ms_three_scans_with_static_latch",
+      "observation_age_s": 1.1268830299377441,
+      "semantic_role": "unclassified_obstacle",
+      "sensor_x": 1.7560160295000573,
+      "sensor_y": -0.37083902337151653,
+      "stamp": 1796770989.2641754,
+      "stationary_history": true,
+      "visibility_hazard": true,
+      "vx": 0,
+      "vy": 0,
+      "xmax": 0.48299702926084676,
+      "xmin": 0.10107505063022515,
+      "ymax": -1.6918335954081818,
+      "ymin": -1.8508905833631308
+    }
+  ],
+  "check_prediction": [
+    [
+      3.2361465410500614,
+      0.019198255013164085,
+      0.17393202658510915
+    ],
+    [
+      3.30987692251196,
+      0.031437132044544194,
+      0.16652600171602075
+    ],
+    [
+      3.383691446767662,
+      0.042947997194635754,
+      0.15885994242089302
+    ],
+    [
+      3.457540871068861,
+      0.05390577025611057,
+      0.15173943885781466
+    ],
+    [
+      3.531376807753923,
+      0.06443008761012749,
+      0.14557298342472896
+    ],
+    [
+      3.605145572513356,
+      0.07464718715651542,
+      0.14074992905992595
+    ],
+    [
+      3.678787147380583,
+      0.08463541600769095,
+      0.137140267765285
+    ],
+    [
+      3.7522344460735666,
+      0.09443770319781256,
+      0.1344326938359957
+    ],
+    [
+      3.8254217888341526,
+      0.10412182806442415,
+      0.13267368758246698
+    ],
+    [
+      3.8982902936004615,
+      0.11367878108474805,
+      0.1313094580793702
+    ],
+    [
+      3.9707747602956505,
+      0.12312577159271423,
+      0.13028886991562086
+    ],
+    [
+      4.042825550700934,
+      0.13244382440889418,
+      0.1293122748527891
+    ],
+    [
+      4.114395898227199,
+      0.14161744227760892,
+      0.1282669663507438
+    ],
+    [
+      4.185435868999529,
+      0.15067351915635213,
+      0.12742707969292713
+    ],
+    [
+      4.255916531061103,
+      0.1596307481440567,
+      0.1268459229590543
+    ],
+    [
+      4.325822350218576,
+      0.1685178485854076,
+      0.12661074442024153
+    ],
+    [
+      4.395127728510345,
+      0.17732434356250176,
+      0.1264809374369336
+    ],
+    [
+      4.463794777596276,
+      0.18602184673163624,
+      0.12621733481792313
+    ],
+    [
+      4.531774093494756,
+      0.19462297003730428,
+      0.12602324383459612
+    ],
+    [
+      4.599016746207046,
+      0.20316103788697704,
+      0.12615801634195278
+    ],
+    [
+      4.665489082465011,
+      0.21166440110013887,
+      0.12670144516600557
+    ],
+    [
+      4.731163426564616,
+      0.22017695799932152,
+      0.12780688674580068
+    ],
+    [
+      4.796010053501694,
+      0.22876247718699663,
+      0.1297094686654694
+    ],
+    [
+      4.860006222737569,
+      0.23747122399691104,
+      0.13243286888923594
+    ],
+    [
+      4.923145641358678,
+      0.24633168108327283,
+      0.13582291659572313
+    ]
+  ]
+}

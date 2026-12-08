@@ -1,0 +1,97 @@
+{
+  "run_id": "20261208_182122-closed-frenet-ground-attempt",
+  "date": "2026-12-08",
+  "controller": "closed_loop_frenet_cpp_mppi",
+  "code_fingerprint": "bffc7beae6f39667cf66d641ce0db10763d32c71fe31a76a8a9d8b8ccd5520e6",
+  "route_length_m": 7.126133727533266,
+  "on_vehicle": {
+    "completed_right_pass": true,
+    "returned_to_centerline": false,
+    "route_completed": false,
+    "operator_contact_report": null,
+    "motion_window_to_stop_s": 7.18538179799998,
+    "rejoin": {
+      "plan_id": 324,
+      "time_from_motion_window_s": 5.954691633000039,
+      "planned_length_m": 1.4,
+      "estimated_rear_clearance_m": 0.05859217741547784,
+      "position": {
+        "s_m": 5.469938486735766,
+        "d_m": -0.37589250366290783,
+        "yaw_from_route_deg": -1.7157821181135815
+      }
+    },
+    "stop": {
+      "position": {
+        "s_m": 6.428361164244919,
+        "d_m": -0.2529062045781292,
+        "yaw_from_route_deg": 26.499839932500585
+      },
+      "candidate_rejections": {
+        "curvature": 1,
+        "generic_corridor_curvature_or_heading": 18,
+        "generic_path_deviation": 1
+      },
+      "reason": "generic_no_feasible_path",
+      "plan_id": 330
+    },
+    "final": {
+      "position": {
+        "s_m": 6.685142855665425,
+        "d_m": -0.10378401724131636,
+        "yaw_from_route_deg": 25.75839505788501
+      },
+      "endpoint_distance_m": 0.45303870758350123,
+      "stationary_confirmed": true,
+      "wheel_erpm": 0.0
+    }
+  },
+  "software_cases": [
+    {
+      "case": "none",
+      "passed": true,
+      "center_return": true,
+      "simulated_body_contact": false,
+      "endpoint_error_m": 0.018723995815615794,
+      "minimum_independent_separation_m": 0.16061488707972682
+    },
+    {
+      "case": "none_right_fast",
+      "passed": true,
+      "center_return": true,
+      "simulated_body_contact": false,
+      "endpoint_error_m": 0.01173943677949075,
+      "minimum_independent_separation_m": 0.14409550054423625
+    },
+    {
+      "case": "none_left",
+      "passed": true,
+      "center_return": true,
+      "simulated_body_contact": false,
+      "endpoint_error_m": 0.02047404219221333,
+      "minimum_independent_separation_m": 0.16824240081226377
+    },
+    {
+      "case": "release",
+      "passed": true,
+      "center_return": false,
+      "simulated_body_contact": false,
+      "endpoint_error_m": null,
+      "minimum_independent_separation_m": 0.23279493785551164
+    },
+    {
+      "case": "scan_timeout",
+      "passed": true,
+      "center_return": false,
+      "simulated_body_contact": false,
+      "endpoint_error_m": null,
+      "minimum_independent_separation_m": 0.18596338324802164
+    }
+  ],
+  "source_sha256": {
+    "result.json": "f715459483edc09cc321bdc60d9b57681da7bb9312013b3e1a39f6c828cd0a8d",
+    "status_events.json": "c2b2d44b214cc90f19e98d6b6186b26fafd3eec85f516052bec92e69800a7d6f",
+    "tracking_trace.json": "f9880abe3fbd14f76f9067ffbfb033c475bd9d97e5cd0cd842a14a0a06137c93",
+    "command_trace.json": "407229916740664827a0326b59a99bd361d90f25f65441735b930d5d90899a90"
+  }
+}

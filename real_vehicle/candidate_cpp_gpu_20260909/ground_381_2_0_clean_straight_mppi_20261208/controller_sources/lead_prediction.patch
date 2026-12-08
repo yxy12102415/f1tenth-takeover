@@ -1,0 +1,88 @@
+--- shared-node.cpp
++++ straight-lead-node.cpp
+@@ -52,6 +52,8 @@
+     return observation_data ? *observation_data : empty;
+   }
+   double observation_receipt=-INF;
++  double lead_link_stamp=-INF;
++  bool lead_running=false,lead_has_run=false;
+   double window_receipt=-INF, window_source=-INF, window_started=-INF;
+   bool window_latched=false;
+   HeldSteering window_steering;
+@@ -64,6 +66,7 @@
+   bool planning;
+   bool require_motion_window=false;
+   bool use_motion_yaw_rate=false;
++  double straight_lead_cruise=0.,straight_lead_hold=.4;
+   ObservationFreshness observation_freshness;
+   int admitted_candidate_switches=-1;
+   unsigned solver_plan_resets=0;
+@@ -86,6 +89,7 @@
+   rclcpp::Subscription<ackermann_msgs::msg::AckermannDriveStamped>::SharedPtr window_steering_sub;
+   rclcpp::Subscription<std_msgs::msg::Bool>::SharedPtr quality_sub, enable_sub, gate_monitor_sub;
+   rclcpp::Subscription<std_msgs::msg::String>::SharedPtr plan_sub, window_sub, controller_state_sub, observation_sub;
++  rclcpp::Subscription<std_msgs::msg::String>::SharedPtr lead_link_sub;
+   rclcpp::Publisher<std_msgs::msg::String>::SharedPtr plan_pub, status_pub, observation_pub;
+   rclcpp::Publisher<std_msgs::msg::Bool>::SharedPtr valid_pub;
+   rclcpp::Publisher<ackermann_msgs::msg::AckermannDriveStamped>::SharedPtr
+@@ -711,8 +715,13 @@
+       o["source_scan_mono"]=i.sr;o["generated_mono"]=mono();
+       o["scan_pose"]=path_json(Path{q})[0];o["scan_pose_span_s"]=span;
+       const double identity_begin=mono();
+-      o["occupancies"]=lead_identity->apply(generic->snapshot(),points,q,i.ss,i.scan->angle_min,i.scan->angle_max);
++      const bool lead_link_fresh=now-i.lead_link_stamp>=0. && now-i.lead_link_stamp<=.20;
++      const double running_cruise=lead_link_fresh && i.lead_running?straight_lead_cruise:0.;
++      o["occupancies"]=lead_identity->apply(generic->snapshot(),points,q,i.ss,i.scan->angle_min,
++                                           i.scan->angle_max,running_cruise);
+       o["lead_identity"]=lead_identity->status();
++      if(straight_lead_cruise>0. && lead_link_fresh)
++        generic->set_straight_lead_motion(o,straight_lead_cruise,i.lead_running,i.lead_has_run,straight_lead_hold);
+       if(generic->lead_only_motion_prediction)
+         o["non_lead_collision_model"]="last_measured_static_hull";
+       o["lead_identity_ms"]=(mono()-identity_begin)*1000.;
+@@ -785,7 +794,8 @@
+         double scan_time=0.,plan_begin=mono();
+         const bool refresh_prearm=prearm_path_refresh.update(i.enabled,i.speed,i.pose);
+         if(refresh_prearm)generic->refresh_prearm_path();
+-        Candidate candidate=generic->plan_occupancies(*planner,i.pose,used_scan,i.speed,observation["occupancies"],generic->preferred_gap);
++        Candidate candidate=generic->plan_occupancies(*planner,i.pose,used_scan,i.speed,
++            observation["occupancies"],generic->preferred_gap,true,-1.,&scan_pose);
+         Json::Value generic_status=observation;
+         generic_status["generic_avoidance"]=true;
+         generic_status["route_aligned_opponent_prior"]=generic->route_aligned_opponent_prior;
+@@ -992,6 +1002,10 @@
+     pass_goal.heading=assets->route.front().yaw;
+     pass_goal.configure(runtime_config["pass_stop_goal_v2"]);
+     generic->route_aligned_opponent_prior=runtime_config.get("route_aligned_opponent_prior_v1",false).asBool();
++    straight_lead_cruise=runtime_config.get("straight_lead_cruise_mps",0.).asDouble();
++    straight_lead_hold=runtime_config["lead_identity_v1"].get("straight_prediction_hold_s",.4).asDouble();
++    if(!std::isfinite(straight_lead_cruise) || straight_lead_cruise<0. ||
++       straight_lead_cruise>kMaximumObservedObstacleSpeedMps)throw std::runtime_error("straight_lead_cruise_invalid");
+     if(generic->stationary_scene && runtime_config.get("first_physical_scope","").asString()!="stationary_obstacle_only")
+       throw std::runtime_error("stationary_scene_scope_mismatch");
+     generic->map_speed_feasibility=runtime_config["mpc_tracking_v10"].get("map_speed_feasibility",false).asBool();
+@@ -1048,6 +1062,24 @@
+     rclcpp::Node& sensors=receiver ? *receiver : *this;
+     sensor_callback_group=sensors.create_callback_group(rclcpp::CallbackGroupType::MutuallyExclusive);
+     rclcpp::SubscriptionOptions sensor_options;sensor_options.callback_group=sensor_callback_group;
++    if(planning && straight_lead_cruise>0.)lead_link_sub=sensors.create_subscription<std_msgs::msg::String>(
++      "/stand_pf/opp_link_status",1,[this](std_msgs::msg::String::ConstSharedPtr msg) {
++        Json::Value v;Json::Reader reader;
++        if(!reader.parse(msg->data,v) || !v.get("ready",false).asBool() ||
++           !v["published_mono"].isNumeric() || !v["acknowledgement_age_s"].isNumeric() ||
++           !v["requested_drive"].isBool() || !v["receiver"]["state"].isInt())return;
++        const double source=v["published_mono"].asDouble(),ack_age=v["acknowledgement_age_s"].asDouble();
++        const double now=mono();
++        if(!std::isfinite(source+ack_age) || ack_age<0. || now-source<0. || now-source+ack_age>.20)return;
++        const int state=v["receiver"]["state"].asInt();
++        const bool running=v["requested_drive"].asBool();
++        if((running && state!=3) || (!running && state!=2 && state!=4))return;
++        std::lock_guard<std::mutex> g(input_mutex);
++        const double acknowledged=source-ack_age;
++        if(acknowledged<=input.lead_link_stamp)return;
++        input.lead_link_stamp=acknowledged;
++        input.lead_running=running;input.lead_has_run|=running;
++      },sensor_options);
+     if(!planning && tracker_type=="dynamic_mpc")
+       window_steering_sub=sensors.create_subscription<ackermann_msgs::msg::AckermannDriveStamped>(
+         "/stand_pf/actuator_input",10,[this](ackermann_msgs::msg::AckermannDriveStamped::ConstSharedPtr msg) {
