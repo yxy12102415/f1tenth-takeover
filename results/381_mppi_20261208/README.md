@@ -1,8 +1,22 @@
 # 381 2.0 moving-opponent MPPI field trial
 
-In a supervised 7.13 m straight-route trial, F1 completed a right-side pass and began rejoining the reference line. It stopped 45.3 cm short of the endpoint. The final lateral offset was 10.4 cm to the right. The result records a completed pass and an incomplete return and endpoint. Contact was unreported for this run.
+In a supervised trial on a 7.13 m straight route, F1 passed the moving lead vehicle on the right. It began returning to the reference line but stopped before reaching it or the goal. At rest, F1 was 44.1 cm short of the goal along the route and 10.4 cm to the right of the line. The straight-line distance to the goal was **45.3 cm**. The operator did not report whether contact occurred.
 
-![Planned and measured trajectories, including the final stop](trajectory.png)
+[![Route-relative trajectories, progress over time and stopping position](trajectory.png)](trajectory.pdf)
+
+*Figure 1. Panel (a) expands the lateral axis to show the pass. Negative offsets indicate the right side of the route. The green diamond marks selection of the return plan. Panel (b) shows route progress from the start of the motion window. Panel (c) uses equal scales to show the distance from the final position to the goal.*
+
+The blue curve shows particle-filter position estimates. It becomes dashed after the stop request. Orange circles show the lead vehicle only when LiDAR observations were available. The exported data contain no sampled return path, so the figure marks the planning decision without drawing a predicted trajectory.
+
+[Vector PDF](trajectory.pdf) · [Trajectory CSV](trajectory.csv) · [Plotting script](plot_trajectory.py)
+
+To regenerate both figures from the repository root with NumPy, Matplotlib and Pillow installed, run
+
+```bash
+python3 results/381_mppi_20261208/plot_trajectory.py
+```
+
+## Trial events
 
 | Event | Field result |
 |---|---:|

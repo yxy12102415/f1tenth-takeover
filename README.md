@@ -4,12 +4,18 @@ Fixed-route navigation, obstacle avoidance, and a moving-opponent overtaking
 experiment on a real F1TENTH vehicle. The laptop simulation results are reported
 separately.
 
-**Latest field checkpoint (2026-12-08, 381 2.0).** C++ MPPI completed a right-side
-pass of the moving lead and began returning to the reference line. The vehicle
-stopped 45.3 cm short of the endpoint, about 10.4 cm right of the line. The
-on-vehicle run logged an incomplete return and endpoint. [Trajectory and run evidence](results/381_mppi_20261208/) · [Controller and offline planner sources](real_vehicle/candidate_cpp_gpu_20260909/ground_381_2_0_clean_straight_mppi_20261208/).
+**MPPI field trial · 381 2.0 · 8 December 2026.** On a 7.13 m straight route,
+the F1TENTH car passed a moving vehicle on the right and began to return to the
+reference line. It stopped 44.1 cm short of the goal along the route and 10.4 cm
+to the right of the line. The straight-line distance to the goal was **45.3 cm**.
 
-![381 2.0 moving-opponent MPPI field trajectory](results/381_mppi_20261208/trajectory.png)
+[![MPPI field trial showing the right-side pass, route progress and final stopping position](results/381_mppi_20261208/trajectory.png)](results/381_mppi_20261208/trajectory.pdf)
+
+*Figure 1. The blue line shows the estimated vehicle position and becomes dashed
+after the stop request. Orange circles mark LiDAR observations of the lead vehicle.
+Panel (a) expands the lateral axis. Panel (c) uses equal scales.*
+
+[Vector PDF](results/381_mppi_20261208/trajectory.pdf) · [Trajectory CSV](results/381_mppi_20261208/trajectory.csv) · [Plotting script](results/381_mppi_20261208/plot_trajectory.py) · [Trial details](results/381_mppi_20261208/) · [Controller and offline planner](real_vehicle/candidate_cpp_gpu_20260909/ground_381_2_0_clean_straight_mppi_20261208/)
 
 **Earlier 381 checkpoint (2026-11-17).** C++ dynamic MPC completed the route
 around a stationary lead, with no operator-reported contact. [Trial and trajectory](results/381_20261117/).
