@@ -36,9 +36,19 @@ improves some passing trials but is not a uniformly faster, stable release.
 
 ## Onboard obstacle-avoidance demo
 
+### MPC · Onboard view
+
 [![Onboard MPC obstacle-avoidance demo](media/MPC_Avoidance_preview.gif)](media/MPC_Avoidance.mp4)
 
 [Watch or download the full video](media/MPC_Avoidance.mp4) — 32.4 s, with original audio. The silent looping preview shows a 12-second excerpt; the MP4 preserves the complete recording.
+
+### Frenet Lattice + Dynamic MPC (DMPC) · External view
+
+Frenet Lattice plans a path around the stationary obstacles, and Dynamic MPC tracks it on the F1TENTH car.
+
+[![External view of the F1TENTH car avoiding two obstacles](media/frenet-lattice-dmpc-avoidance.gif)](media/frenet-lattice-dmpc-avoidance.mp4)
+
+[Full run with audio (MP4, 25.3 s)](media/frenet-lattice-dmpc-avoidance.mp4) · The preview combines two 6-second excerpts.
 
 ## Simulation overtaking demo
 
