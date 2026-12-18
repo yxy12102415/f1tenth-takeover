@@ -3,7 +3,7 @@
 ## Simulation overtaking
 
 - Video: [Simulation_Overtaking_Success.mp4](Simulation_Overtaking_Success.mp4)
-- README preview: [Simulation_Overtaking_Success_preview.gif](Simulation_Overtaking_Success_preview.gif)
+- README preview: [passing-preview.webp](passing-preview.webp) (first 14 seconds, 7 fps) · [Original GIF](Simulation_Overtaking_Success_preview.gif)
 - Source: user-provided simulation screen recording, `dcb4fa1b3221eadb6209f4f414a8720b_raw.mp4` (approximately 171.08 s).
 - Source SHA-256: `0a6ef7c3b034191acd12bfa2112c7e0b3d80f91cd5d203ba7b1266febd88304e`.
 - Selected source interval: `00:02:29.000` to `00:02:48.500`, a single continuous excerpt from the final recorded attempt, without internal cuts or speed changes.
@@ -32,4 +32,6 @@ ffmpeg -t 14 -i media/Simulation_Overtaking_Success.mp4 \
 
 ## Onboard static-obstacle avoidance
 
-[MPC_Avoidance.mp4](MPC_Avoidance.mp4) and [MPC_Avoidance_preview.gif](MPC_Avoidance_preview.gif) are the existing onboard demonstration linked from the main README. They are unchanged by the simulation-video edit.
+[Onboard preview](onboard-preview.webp) shows 17.5–25.0 s of [MPC_Avoidance.mp4](MPC_Avoidance.mp4). The [original GIF](MPC_Avoidance_preview.gif) is also available.
+
+[External preview](external-preview.webp) shows 0.8–8.8 s of [the Frenet Lattice and Dynamic MPC run](frenet-lattice-dmpc-avoidance.mp4). Both previews are silent loops at original speed.

@@ -1,8 +1,21 @@
 # F1TENTH Takeover
 
-Fixed-route navigation, obstacle avoidance, and a moving-opponent overtaking
-experiment on a real F1TENTH vehicle. The laptop simulation results are reported
-separately.
+| External · Obstacle avoidance | Onboard · Obstacle avoidance |
+| :---: | :---: |
+| ![F1TENTH steering around a stationary obstacle](media/external-preview.webp) | ![Onboard view of the car steering around a stationary obstacle](media/onboard-preview.webp) |
+| [Full MP4 · 25.3 s](media/frenet-lattice-dmpc-avoidance.mp4) | [Full MP4 · 32.4 s](media/MPC_Avoidance.mp4) |
+
+The external clip shows Frenet Lattice planning with Dynamic MPC tracking. The onboard clip shows MPC obstacle avoidance in a separate run.
+
+## Simulation overtaking demo
+
+![Blue ego car passing the orange opponent and rejoining the reference route in simulation](media/passing-preview.webp)
+
+[Full simulation · 19.5 s](media/Simulation_Overtaking_Success.mp4) · [Editing details](media/README.md#simulation-overtaking)
+
+The preview shows the first 14 seconds at original speed. The blue car passes the orange opponent and rejoins the yellow reference route. This is a simulation, not the physical trial below.
+
+## Real-vehicle trials
 
 **MPPI field trial · 381 2.0 · 8 December 2026.** On a 7.13 m straight route,
 the F1TENTH car passed a moving vehicle on the right and began to return to the
@@ -33,30 +46,6 @@ improves some passing trials but is not a uniformly faster, stable release.
 [Speed experiment and preserved failures](docs/SPEED_PROFILE_20261105.md) ·
 [Why Frenet + spline + MPC, and alternatives](docs/PLANNING_CONTROL_TRADEOFFS.md) ·
 [Earlier recovery evidence](docs/STABILITY_20261104.md).
-
-## Onboard obstacle-avoidance demo
-
-### MPC · Onboard view
-
-[![Onboard MPC obstacle-avoidance demo](media/MPC_Avoidance_preview.gif)](media/MPC_Avoidance.mp4)
-
-[Watch or download the full video](media/MPC_Avoidance.mp4) — 32.4 s, with original audio. The silent looping preview shows a 12-second excerpt; the MP4 preserves the complete recording.
-
-### Frenet Lattice + Dynamic MPC (DMPC) · External view
-
-Frenet Lattice plans a path around the stationary obstacles, and Dynamic MPC tracks it on the F1TENTH car.
-
-[![External view of the F1TENTH car avoiding two obstacles](media/frenet-lattice-dmpc-avoidance.gif)](media/frenet-lattice-dmpc-avoidance.mp4)
-
-[Full run with audio (MP4, 25.3 s)](media/frenet-lattice-dmpc-avoidance.mp4) · The preview combines two 6-second excerpts.
-
-## Simulation overtaking demo
-
-[![Completed overtaking maneuver in simulation](media/Simulation_Overtaking_Success_preview.gif)](media/Simulation_Overtaking_Success.mp4)
-
-[Watch or download the successful passing maneuver](media/Simulation_Overtaking_Success.mp4) - 19.5 s, original speed, no audio. In this continuous excerpt from the final recorded attempt, the blue ego vehicle passes the orange opponent, rejoins the yellow reference route, and remains ahead through the end of the clip. Desktop/terminal footage, the battery notification, and RViz tool panels have been removed. The looping preview shows the first 14 seconds at original speed.
-
-This simulation recording is separate from the physical v8 result below; it does not establish real-vehicle overtaking performance. [Editing details](media/README.md#simulation-overtaking)
 
 ## Fitzpatrick v8 field result
 
